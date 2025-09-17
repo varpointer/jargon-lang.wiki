@@ -18,4 +18,4 @@ JargonLang developer roadmap
 1. `for(;;)`
 1. Arrays
 1. `for in`
-1. S
+1. Implement a basic type checker
