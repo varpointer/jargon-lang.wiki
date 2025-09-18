@@ -1,8 +1,8 @@
 JargonLang developer roadmap
 
-1. Floats, strings, and basic operators
 1. Basic parser, with support for binary operation expressions
 1. Unary operations
+1. Parentheses
 1. Variables
 1. Multi-line code
 1. Code blocks
