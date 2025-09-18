@@ -17,4 +17,4 @@ JargonLang developer roadmap
 1. `for(;;)`
 1. Arrays
 1. `for in`
-1. Implement a basic type checker
+1. Semantic Analyzer - with support for type checking and variables
