@@ -1,6 +1,5 @@
 JargonLang developer roadmap
 
-1. Error messages with arrows 
 1. Floats, strings, and basic operators
 1. Basic parser, with support for binary operation expressions
 1. Unary operations
