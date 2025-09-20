@@ -1,6 +1,5 @@
 JargonLang developer roadmap
 
-1. Basic parser, with support for binary operation expressions
 1. Unary operations
 1. Parentheses
 1. Strings
