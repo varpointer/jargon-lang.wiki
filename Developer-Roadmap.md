@@ -23,7 +23,9 @@ JargonLang developer roadmap
 1. `for in`
 1. Semantic Analyzer - with support for type checking and variables
 1. File access with attributes
+1. Methods
 1. `class`es
+1. `public` and `private`
 1. Inheritance
 1. Higher order functions
 1. References and adding a borrow checker to the semantic analyzer
