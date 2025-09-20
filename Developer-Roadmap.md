@@ -22,6 +22,7 @@ JargonLang developer roadmap
 1. Arrays
 1. `for in`
 1. Semantic Analyzer - with support for type checking and variables
+1. Dictionaries
 1. File access with attributes
 1. Methods
 1. `class`es
