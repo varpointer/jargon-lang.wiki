@@ -30,3 +30,4 @@ JargonLang developer roadmap
 1. The `import` keyword and modules
 1. The generator
 1. Built-in modules (C headers)
+-- VERSION 1.0.0
