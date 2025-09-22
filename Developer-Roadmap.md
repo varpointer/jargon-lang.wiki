@@ -31,6 +31,7 @@ JargonLang developer roadmap
 1. Higher order functions
 1. References and adding a borrow checker to the semantic analyzer
 1. The `import` keyword and modules
+1. The transformer
 1. The generator
 1. Built-in modules (C headers)
 
