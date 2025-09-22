@@ -1,6 +1,5 @@
 JargonLang developer roadmap
 
-1. Unary operations
 1. Parentheses
 1. Strings
 1. Comments
