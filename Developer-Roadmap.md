@@ -25,12 +25,11 @@ JargonLang developer roadmap
 1. File access with attributes
 1. Methods
 1. `class`es
-1. `public` and `private`
+1. `public`
 1. Inheritance
 1. Higher order functions
 1. References and adding a borrow checker to the semantic analyzer
 1. The `import` keyword and modules
 1. The transformer
 1. The generator
-
-Built-in modules (C headers) -- VERSION 1.0.0
+1. Built-in modules (C headers) -- VERSION 1.0.0
