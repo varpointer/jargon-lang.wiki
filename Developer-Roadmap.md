@@ -1,6 +1,5 @@
 JargonLang developer roadmap
 
-1. Parentheses
 1. Strings
 1. Comments
 1. Comparisons
