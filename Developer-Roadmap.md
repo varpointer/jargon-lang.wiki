@@ -1,6 +1,5 @@
 JargonLang developer roadmap
 
-1. Chars
 1. Comparisons
 1. Logical and bitwise operations
 1. Variables
