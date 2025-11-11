@@ -1,15 +1,8 @@
 JargonLang developer roadmap
 
-1. Comparisons
-1. Logical and bitwise operations
-1. Variables
-1. Multi-line code
-1. Variables
-1. Code blocks
-1. Implicit code blocks
-1. built-in functions
 1. user functions
 1. `func main()`
+1. built-in functions
 1. `if`/`else`/`elseif`
 1. `while` loops
 1. `continue` and `break`
