@@ -1,8 +1,7 @@
 JargonLang developer roadmap
 
-1. user functions
-1. `func main()`
-1. built-in functions
+1. function declarations and `func main()`
+1. function calls
 1. `if`/`else`/`elseif`
 1. `while` loops
 1. `continue` and `break`
