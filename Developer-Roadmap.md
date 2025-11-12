@@ -1,6 +1,5 @@
 JargonLang developer roadmap
 
-1. function declarations and `func main()`
 1. function calls
 1. `if`/`else`/`elseif`
 1. `while` loops
@@ -9,6 +8,7 @@ JargonLang developer roadmap
 1. `for(;;)`
 1. Arrays
 1. `for in`
+1. `null` and `bool`
 1. Semantic Analyzer - with support for type checking and variables
 1. Dictionaries
 1. Attributes
