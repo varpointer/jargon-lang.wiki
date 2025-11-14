@@ -1,10 +1,7 @@
 JargonLang developer roadmap
 
-1. function calls
-1. `if`/`else`/`elseif`
 1. `while` loops
 1. `continue` and `break`
-1. Implicit code blocks
 1. `for(;;)`
 1. Arrays
 1. `for in`
