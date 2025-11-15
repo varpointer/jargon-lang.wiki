@@ -8,6 +8,7 @@ JargonLang developer roadmap
 1. `void` and `bool`
 1. Semantic Analyzer - with support for type checking and variables
 1. Endless loops with the `loop` keyword
+1. `+=`, `-=`, `++`, and all similar assignment operators
 1. Dictionaries
 1. Attributes
 1. Methods
