@@ -1,8 +1,5 @@
 JargonLang developer roadmap
 
-1. `while` loops
-1. `continue` and `break`
-1. `for(;;)`
 1. Arrays
 1. `for in`
 1. `void` and `bool`
