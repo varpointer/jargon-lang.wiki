@@ -1,6 +1,6 @@
 JargonLang developer roadmap
 
-1. Arrays
+1. Arrays and the array type
 1. `for in`
 1. `void` and `bool`
 1. Semantic Analyzer - with support for type checking and variables
@@ -12,6 +12,7 @@ JargonLang developer roadmap
 1. `class`es
 1. `public`
 1. Inheritance
+1. Complex types <>
 1. Higher order functions
 1. References and adding a borrow checker to the semantic analyzer
 1. The `import` keyword and modules
