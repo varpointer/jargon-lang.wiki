@@ -8,6 +8,7 @@ JargonLang developer roadmap
 1. `+=`, `-=`, `++`, and all similar assignment operators
 1. Dictionaries
 1. Attributes
+1. `foreach i, v in`
 1. Methods
 1. `class`es
 1. `public`
