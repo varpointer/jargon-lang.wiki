@@ -1,6 +1,5 @@
 JargonLang developer roadmap
 
-1. `foreach in`
 1. `void` and `bool`
 1. `a in b`
 1. Semantic Analyzer - with support for type checking and variables
@@ -9,6 +8,7 @@ JargonLang developer roadmap
 1. Dictionaries
 1. Attributes
 1. `foreach i, v in`
+1. Constants and static variables
 1. Methods
 1. `class`es
 1. `public`
