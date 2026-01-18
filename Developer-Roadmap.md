@@ -1,6 +1,5 @@
 JargonLang developer roadmap
 
-1. `void` and `bool`
 1. `a in b`
 1. Semantic Analyzer - with support for type checking and variables
 1. Endless loops with the `loop` keyword
